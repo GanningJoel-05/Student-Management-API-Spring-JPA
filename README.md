@@ -90,4 +90,4 @@ All endpoints are tested using **Postman**.
 
 ## 👨‍💻 Author
 **Ganning Joel J**  
-Java Backend Developer
+Java Backend and Full Stack Developer
